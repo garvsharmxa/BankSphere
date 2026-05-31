@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C6685AFCA707C1A4DA2E66 /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4D9D6764036E0B01A2353E /* TransactionRowView.swift */; };
+		01714158A0B15EBE8C0A2005 /* MainTabBarContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B80BBDB87C5B3C1AE679C0E /* MainTabBarContainerView.swift */; };
+		0205C8CCD6EFB72B641E3B91 /* BankSphereApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1244DBBF8ACC6864698BD836 /* BankSphereApp.swift */; };
+		03B3997596DBED6207B3A14A /* AccountActionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9D946673B280DCDBA6E8D0 /* AccountActionView.swift */; };
+		03FF7C76B1A668924CA4CD1A /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348C8634F8D64E0EDE68C1B8 /* CustomTextField.swift */; };
+		08A44DDCCCBFC03770FC965F /* BankingCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A3ECF2ABB9C0493550E3B42 /* BankingCardView.swift */; };
+		15C39D15E0F7FE007D9999A7 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4871C0A7252AFC8023E13226 /* AuthModels.swift */; };
+		1626F51E20F9048C3EA6841E /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8792F77456053AD793021559 /* DashboardViewModel.swift */; };
+		1C298E039A466409E1B70C46 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66820C6C86765DDA35D95676 /* AuthViewModel.swift */; };
+		1C73CB28B7783D805B46773B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 890B5EE2F7B0BC62AA11A1FE /* Assets.xcassets */; };
+		218F84A3B1DA8F0EE861C288 /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 398F5F1728FD789325E32773 /* KeychainManager.swift */; };
+		391FD4636160A0A2176C3FF2 /* AccountModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B48AC4FF59FAD95F4A8EC7 /* AccountModels.swift */; };
+		3C55596316BF06082E593BCC /* APIEndpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0206BFEA69DF28D10CE2D23C /* APIEndpoints.swift */; };
+		457CAD9F596E8FDFA9EE6BB9 /* KycVerificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7032F5787AFD549FE71203 /* KycVerificationView.swift */; };
+		5AFB7F7F760952E7271963F9 /* TransactionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F622517D178495B0B6DAC1C4 /* TransactionModels.swift */; };
+		700FCAE099ADD1EF47C06192 /* CreateAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046227D6CED808EC13243625 /* CreateAccountView.swift */; };
+		7E38C3A20F799176B4B8F271 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB6B99A28BA4C8ACFA86297 /* Theme.swift */; };
+		80E6137A48CEA5DDEC7781DB /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A27734316C2F6BCADCCD65A /* LoginView.swift */; };
+		83E3E29217DAEFF1C5A503EC /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 271936AB1EABA12DC39F2816 /* DashboardView.swift */; };
+		840C5767C5BBA185145F4819 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C7AB122DC9DA8F63B22CB2 /* RegisterView.swift */; };
+		AC570ABD9EE2A326D4C47C8B /* SkeletonLoaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A78D690DEB7FC43CB33120 /* SkeletonLoaderView.swift */; };
+		B9E97D7DC997D9BFECFBB648 /* TransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94BF70B845278D2679D4B1EA /* TransferView.swift */; };
+		C5F881749775F7CDBCD4535B /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFEC40DE59E120F3483E9467 /* NetworkManager.swift */; };
+		CEDA27D1C909368A07B0D724 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294E1429C357C6349A6B8015 /* ProfileView.swift */; };
+		D797E31B9707566648B4667F /* BiometricAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1289BCF4610092F9DEEC064F /* BiometricAuthManager.swift */; };
+		E358337522D888C3BE728438 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78826C4C1D1406DBE317021F /* CustomButton.swift */; };
+		E3FCC42391AAE8B08E985876 /* CardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72004CA18F54AB264A1FF3C /* CardModels.swift */; };
+		E756143F519E289A516CB52D /* NotificationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D6319412EA94FBF737FB33 /* NotificationListView.swift */; };
+		EED738DC3740B6BC4182D4CA /* CacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C9FBB2C6CA5556695EE051 /* CacheManager.swift */; };
+		F215D58FCE8734A85090E178 /* CardsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0974F48884D314CB6BD18D8 /* CardsListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0206BFEA69DF28D10CE2D23C /* APIEndpoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpoints.swift; sourceTree = "<group>"; };
+		046227D6CED808EC13243625 /* CreateAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAccountView.swift; sourceTree = "<group>"; };
+		1244DBBF8ACC6864698BD836 /* BankSphereApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankSphereApp.swift; sourceTree = "<group>"; };
+		1289BCF4610092F9DEEC064F /* BiometricAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricAuthManager.swift; sourceTree = "<group>"; };
+		21B48AC4FF59FAD95F4A8EC7 /* AccountModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountModels.swift; sourceTree = "<group>"; };
+		271936AB1EABA12DC39F2816 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		294E1429C357C6349A6B8015 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		3410514723920C63E271763C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		348C8634F8D64E0EDE68C1B8 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		398F5F1728FD789325E32773 /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		3B80BBDB87C5B3C1AE679C0E /* MainTabBarContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarContainerView.swift; sourceTree = "<group>"; };
+		4871C0A7252AFC8023E13226 /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		4A27734316C2F6BCADCCD65A /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		5A3ECF2ABB9C0493550E3B42 /* BankingCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankingCardView.swift; sourceTree = "<group>"; };
+		63195A1ECB188D0F1F21A4FC /* BankSphere.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BankSphere.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		66820C6C86765DDA35D95676 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		74C9FBB2C6CA5556695EE051 /* CacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CacheManager.swift; sourceTree = "<group>"; };
+		78826C4C1D1406DBE317021F /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButton.swift; sourceTree = "<group>"; };
+		8792F77456053AD793021559 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		890B5EE2F7B0BC62AA11A1FE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8D7032F5787AFD549FE71203 /* KycVerificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KycVerificationView.swift; sourceTree = "<group>"; };
+		94BF70B845278D2679D4B1EA /* TransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferView.swift; sourceTree = "<group>"; };
+		98A78D690DEB7FC43CB33120 /* SkeletonLoaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkeletonLoaderView.swift; sourceTree = "<group>"; };
+		9C9D946673B280DCDBA6E8D0 /* AccountActionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountActionView.swift; sourceTree = "<group>"; };
+		B0974F48884D314CB6BD18D8 /* CardsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardsListView.swift; sourceTree = "<group>"; };
+		B72004CA18F54AB264A1FF3C /* CardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardModels.swift; sourceTree = "<group>"; };
+		CCB6B99A28BA4C8ACFA86297 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D4C7AB122DC9DA8F63B22CB2 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		DFEC40DE59E120F3483E9467 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		E1D6319412EA94FBF737FB33 /* NotificationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationListView.swift; sourceTree = "<group>"; };
+		EE4D9D6764036E0B01A2353E /* TransactionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRowView.swift; sourceTree = "<group>"; };
+		F622517D178495B0B6DAC1C4 /* TransactionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D39B7B81ECCD7EEAF976260 /* KYC */ = {
+			isa = PBXGroup;
+			children = (
+				2D04BF6A22316C1A5472383E /* Views */,
+			);
+			path = KYC;
+			sourceTree = "<group>";
+		};
+		19D326D86E96CCB7660BE92C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				5A3ECF2ABB9C0493550E3B42 /* BankingCardView.swift */,
+				78826C4C1D1406DBE317021F /* CustomButton.swift */,
+				348C8634F8D64E0EDE68C1B8 /* CustomTextField.swift */,
+				98A78D690DEB7FC43CB33120 /* SkeletonLoaderView.swift */,
+				EE4D9D6764036E0B01A2353E /* TransactionRowView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		1EAEFC26892D9C9DC71273EF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				21B48AC4FF59FAD95F4A8EC7 /* AccountModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		26E002B39B4E999BDB514C56 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				0206BFEA69DF28D10CE2D23C /* APIEndpoints.swift */,
+				DFEC40DE59E120F3483E9467 /* NetworkManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		2C77C7CE967B476B862A806A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F622517D178495B0B6DAC1C4 /* TransactionModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2D04BF6A22316C1A5472383E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8D7032F5787AFD549FE71203 /* KycVerificationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		31333627A0865FCADEEC1549 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				271936AB1EABA12DC39F2816 /* DashboardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		31675CBD65E81FE7816924CB /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3B71807FF3F641B976988366 /* Account */,
+				EDE5066849C84F5C7EFFB8A5 /* Auth */,
+				52CF1F4FC2184BAB2C6DA8E3 /* Card */,
+				AEE26AAAB7ABAA4E862AA52B /* Dashboard */,
+				0D39B7B81ECCD7EEAF976260 /* KYC */,
+				41443C3B402714C2DB07BD66 /* Notification */,
+				7208F9EF330F7DACE4F39552 /* Profile */,
+				D14029B177810A4448FAFD95 /* Transaction */,
+				C7F497A64E44A66F0D94A122 /* Transfer */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		38487E13EB7D497BCE45F233 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E1D6319412EA94FBF737FB33 /* NotificationListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3B71807FF3F641B976988366 /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				1EAEFC26892D9C9DC71273EF /* Models */,
+				49DBEE8EDCFEFF47055210B7 /* Views */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		41443C3B402714C2DB07BD66 /* Notification */ = {
+			isa = PBXGroup;
+			children = (
+				38487E13EB7D497BCE45F233 /* Views */,
+			);
+			path = Notification;
+			sourceTree = "<group>";
+		};
+		49DBEE8EDCFEFF47055210B7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9C9D946673B280DCDBA6E8D0 /* AccountActionView.swift */,
+				046227D6CED808EC13243625 /* CreateAccountView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		52CF1F4FC2184BAB2C6DA8E3 /* Card */ = {
+			isa = PBXGroup;
+			children = (
+				7EA7BA1F93AB70EA57CBF9E3 /* Models */,
+				EC0D305AA75098590B7DC24C /* Views */,
+			);
+			path = Card;
+			sourceTree = "<group>";
+		};
+		57BB9C3D88B85B7AB560FEA5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				63195A1ECB188D0F1F21A4FC /* BankSphere.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5B422B06F26E6B2BA71DA7BA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				94BF70B845278D2679D4B1EA /* TransferView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7208F9EF330F7DACE4F39552 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				9D7FF17D0C8349E2B5B19EC0 /* Views */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		7EA7BA1F93AB70EA57CBF9E3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B72004CA18F54AB264A1FF3C /* CardModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7F4DA09A6B6DF3B61A313A2F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				66820C6C86765DDA35D95676 /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9D7FF17D0C8349E2B5B19EC0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				294E1429C357C6349A6B8015 /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9E2C09957667B7F3416E6D4F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				26E002B39B4E999BDB514C56 /* Network */,
+				EC5BCA543AC2F795317AA554 /* Security */,
+				F92ED1D641A3F33E1BCB2E9D /* Storage */,
+				DD0B535EBB4B6B6ABF1D8DF8 /* Theme */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A374C92A372FDE9908293AD1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1244DBBF8ACC6864698BD836 /* BankSphereApp.swift */,
+				3B80BBDB87C5B3C1AE679C0E /* MainTabBarContainerView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AEE26AAAB7ABAA4E862AA52B /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				BF802019E296227B353316E1 /* ViewModels */,
+				31333627A0865FCADEEC1549 /* Views */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		B3FB11A880011413C51C7751 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4871C0A7252AFC8023E13226 /* AuthModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BF802019E296227B353316E1 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8792F77456053AD793021559 /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C7F497A64E44A66F0D94A122 /* Transfer */ = {
+			isa = PBXGroup;
+			children = (
+				5B422B06F26E6B2BA71DA7BA /* Views */,
+			);
+			path = Transfer;
+			sourceTree = "<group>";
+		};
+		D14029B177810A4448FAFD95 /* Transaction */ = {
+			isa = PBXGroup;
+			children = (
+				2C77C7CE967B476B862A806A /* Models */,
+			);
+			path = Transaction;
+			sourceTree = "<group>";
+		};
+		DD0B535EBB4B6B6ABF1D8DF8 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				CCB6B99A28BA4C8ACFA86297 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		E07054643BA47F6CBBB900E8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4A27734316C2F6BCADCCD65A /* LoginView.swift */,
+				D4C7AB122DC9DA8F63B22CB2 /* RegisterView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EBB25FBA3E4A6C33CE2955E6 = {
+			isa = PBXGroup;
+			children = (
+				890B5EE2F7B0BC62AA11A1FE /* Assets.xcassets */,
+				3410514723920C63E271763C /* Info.plist */,
+				A374C92A372FDE9908293AD1 /* App */,
+				19D326D86E96CCB7660BE92C /* Components */,
+				9E2C09957667B7F3416E6D4F /* Core */,
+				31675CBD65E81FE7816924CB /* Features */,
+				57BB9C3D88B85B7AB560FEA5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EC0D305AA75098590B7DC24C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B0974F48884D314CB6BD18D8 /* CardsListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EC5BCA543AC2F795317AA554 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				1289BCF4610092F9DEEC064F /* BiometricAuthManager.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		EDE5066849C84F5C7EFFB8A5 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B3FB11A880011413C51C7751 /* Models */,
+				7F4DA09A6B6DF3B61A313A2F /* ViewModels */,
+				E07054643BA47F6CBBB900E8 /* Views */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		F92ED1D641A3F33E1BCB2E9D /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				74C9FBB2C6CA5556695EE051 /* CacheManager.swift */,
+				398F5F1728FD789325E32773 /* KeychainManager.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9E202E34438C1B294BF1777F /* BankSphere */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38DCFD07DB4E50D8E38E0008 /* Build configuration list for PBXNativeTarget "BankSphere" */;
+			buildPhases = (
+				E210191E8756F732950C5363 /* Sources */,
+				A92E3C743331F9B4BD53C42C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BankSphere;
+			packageProductDependencies = (
+			);
+			productName = BankSphere;
+			productReference = 63195A1ECB188D0F1F21A4FC /* BankSphere.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B6939B2BEC2A23CF8AAADC7F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9E202E34438C1B294BF1777F = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 4C5241091797C4B6955FD6E1 /* Build configuration list for PBXProject "BankSphere" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EBB25FBA3E4A6C33CE2955E6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57BB9C3D88B85B7AB560FEA5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9E202E34438C1B294BF1777F /* BankSphere */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A92E3C743331F9B4BD53C42C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C73CB28B7783D805B46773B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E210191E8756F732950C5363 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C55596316BF06082E593BCC /* APIEndpoints.swift in Sources */,
+				03B3997596DBED6207B3A14A /* AccountActionView.swift in Sources */,
+				391FD4636160A0A2176C3FF2 /* AccountModels.swift in Sources */,
+				15C39D15E0F7FE007D9999A7 /* AuthModels.swift in Sources */,
+				1C298E039A466409E1B70C46 /* AuthViewModel.swift in Sources */,
+				0205C8CCD6EFB72B641E3B91 /* BankSphereApp.swift in Sources */,
+				08A44DDCCCBFC03770FC965F /* BankingCardView.swift in Sources */,
+				D797E31B9707566648B4667F /* BiometricAuthManager.swift in Sources */,
+				EED738DC3740B6BC4182D4CA /* CacheManager.swift in Sources */,
+				E3FCC42391AAE8B08E985876 /* CardModels.swift in Sources */,
+				F215D58FCE8734A85090E178 /* CardsListView.swift in Sources */,
+				700FCAE099ADD1EF47C06192 /* CreateAccountView.swift in Sources */,
+				E358337522D888C3BE728438 /* CustomButton.swift in Sources */,
+				03FF7C76B1A668924CA4CD1A /* CustomTextField.swift in Sources */,
+				83E3E29217DAEFF1C5A503EC /* DashboardView.swift in Sources */,
+				1626F51E20F9048C3EA6841E /* DashboardViewModel.swift in Sources */,
+				218F84A3B1DA8F0EE861C288 /* KeychainManager.swift in Sources */,
+				457CAD9F596E8FDFA9EE6BB9 /* KycVerificationView.swift in Sources */,
+				80E6137A48CEA5DDEC7781DB /* LoginView.swift in Sources */,
+				01714158A0B15EBE8C0A2005 /* MainTabBarContainerView.swift in Sources */,
+				C5F881749775F7CDBCD4535B /* NetworkManager.swift in Sources */,
+				E756143F519E289A516CB52D /* NotificationListView.swift in Sources */,
+				CEDA27D1C909368A07B0D724 /* ProfileView.swift in Sources */,
+				840C5767C5BBA185145F4819 /* RegisterView.swift in Sources */,
+				AC570ABD9EE2A326D4C47C8B /* SkeletonLoaderView.swift in Sources */,
+				7E38C3A20F799176B4B8F271 /* Theme.swift in Sources */,
+				5AFB7F7F760952E7271963F9 /* TransactionModels.swift in Sources */,
+				00C6685AFCA707C1A4DA2E66 /* TransactionRowView.swift in Sources */,
+				B9E97D7DC997D9BFECFBB648 /* TransferView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		34E258C48BB93D2AD63DB3CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.banksphere.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DDE684CDB808196B9636483F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E5249EB13AB21F7D2EF61415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F2AA54FFDA45EB0303499B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.banksphere.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		38DCFD07DB4E50D8E38E0008 /* Build configuration list for PBXNativeTarget "BankSphere" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34E258C48BB93D2AD63DB3CD /* Debug */,
+				F2AA54FFDA45EB0303499B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C5241091797C4B6955FD6E1 /* Build configuration list for PBXProject "BankSphere" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDE684CDB808196B9636483F /* Debug */,
+				E5249EB13AB21F7D2EF61415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B6939B2BEC2A23CF8AAADC7F /* Project object */;
+}

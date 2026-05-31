@@ -1,0 +1,288 @@
+%-------------------------
+% ATS Optimized Java Spring Boot Developer Resume
+% Garv Sharma
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%---------- FONT ----------
+\usepackage{charter}
+
+%---------- COLORS ----------
+\definecolor{primaryblue}{RGB}{0,102,204}
+
+%---------- PAGE SETUP ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%---------- ATS ----------
+\pdfgentounicode=1
+
+%---------- SECTION STYLE ----------
+\titleformat{\section}{
+  \vspace{-3pt}
+  \color{primaryblue}
+  \scshape
+  \large
+  \bfseries
+}{}{0em}{}[\color{primaryblue}\titlerule \vspace{-4pt}]
+
+%---------- CUSTOM COMMANDS ----------
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    #1 \vspace{-1.5pt}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1.5pt}\item
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}
+  \vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\small #1} & \small #2 \\
+  \end{tabular*}
+  \vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.18in]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-4pt}
+}
+
+%===========================================================
+\begin{document}
+
+%---------- HEADER ----------
+
+\begin{center}
+
+{\Huge \textbf{Garv Sharma}} \\[4pt]
+
+\small
+Java Backend Developer | Spring Boot Engineer \\[3pt]
+
+Mumbai, India \;|\;
+\href{mailto:sgarv0710@gmail.com}{sgarv0710@gmail.com} \;|\;
++91-6378339891 \\[3pt]
+
+\href{https://github.com/garvsharmxa}{github.com/garvsharmxa}
+\;|\;
+\href{https://linkedin.com/in/garvsharmxa}{linkedin.com/in/garvsharmxa}
+\;|\;
+\href{https://garvsharma.tech}{garvsharma.tech}
+
+\end{center}
+
+\vspace{-12pt}
+
+%---------- SUMMARY ----------
+
+\section{Professional Summary}
+
+\small{
+Backend Developer with 2+ years of experience specializing in Java and Spring Boot. Skilled in building microservices, RESTful APIs, and real-time systems with a focus on database optimization and latency reduction in fintech and e-commerce.
+}
+
+\vspace{-4pt}
+
+%---------- SKILLS ----------
+
+\section{Technical Skills}
+
+\small{
+
+\textbf{Languages:} Java, SQL, Dart, JavaScript, HTML/CSS \\
+
+\textbf{Frameworks:} Spring Boot, Spring Cloud, Hibernate/JPA, Flutter SDK \\
+
+\textbf{Backend Development:} Microservices, RESTful APIs, WebSockets, Spring Security, JWT, Redis \\
+
+\textbf{Databases \& Cloud:} PostgreSQL, MySQL, MongoDB, AWS, Docker \\
+
+\textbf{Tools \& Architecture:} Git, Postman, Maven, JUnit/Mockito, Clean Architecture, CI/CD
+
+}
+
+\vspace{-6pt}
+
+%---------- EXPERIENCE ----------
+
+\section{Work Experience}
+
+\resumeSubHeadingListStart
+
+%---------- TOPCHAIN ----------
+
+\resumeSubheading
+{Backend Developer}
+{Apr 2025 -- Present}
+{Topchain Technologies Pvt. Ltd.}
+{Mumbai, India}
+
+\resumeItemListStart
+
+\resumeItem{Developed Spring Boot microservices for a regulated fintech platform, securing onboarding with JWT and Digio/DigiLocker APIs.}
+
+\resumeItem{Built high-throughput REST APIs for user authentication and investment portfolio management.}
+
+\resumeItem{Reduced transaction latency by 40\% through PostgreSQL query optimization and Redis caching.}
+
+\resumeItemListEnd
+
+%---------- ROWX ----------
+
+\resumeSubheading
+{Backend Developer}
+{Dec 2024 -- Apr 2025}
+{RowX Inventive LLP}
+{Remote}
+
+\resumeItemListStart
+
+\resumeItem{Engineered e-commerce backend services using Spring Boot, serving 500+ active users.}
+
+\resumeItem{Integrated AI APIs for automated product scanning and product recognition onboarding.}
+
+\resumeItem{Built real-time messaging services using WebSockets, reducing communication latency by 25\%.}
+
+\resumeItemListEnd
+
+%---------- MEDOC ----------
+
+\resumeSubheading
+{Flutter Developer Intern}
+{May 2024 -- Nov 2024}
+{Medoc Health}
+{Remote}
+
+\resumeItemListStart
+
+\resumeItem{Developed healthcare and telemedicine mobile applications using Flutter, Firebase, and REST APIs.}
+
+\resumeItem{Implemented OTP authentication, appointment workflows, and FCM push notifications using BLoC state management.}
+
+\resumeItem{Resolved 15+ production issues across Android and iOS platforms, improving application stability and user experience.}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
+
+%---------- PROJECTS ----------
+
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+%---------- MINIBANK ----------
+
+\resumeProjectHeading
+{MiniBank | Java, Spring Boot, Spring Cloud, Docker, REST APIs}
+{\href{https://github.com/garvsharmxa/minibank}{GitHub}}
+
+\resumeItemListStart
+
+\resumeItem{Built a Spring Boot microservices banking system with dedicated services for accounts, transactions, and authentication.}
+
+\resumeItem{Orchestrated service discovery using Spring Cloud Eureka and managed routing via Spring Cloud API Gateway.}
+
+\resumeItem{Containerized microservices using Docker and managed orchestration with Docker Compose.}
+
+\resumeItemListEnd
+
+%---------- XPRESSBITES ----------
+
+\resumeProjectHeading
+{XpressBites | Java, Spring Boot, WebSockets, Razorpay, PostgreSQL}
+{\href{https://github.com/garvsharmxa/new_xb_new}{GitHub}}
+
+\resumeItemListStart
+
+\resumeItem{Developed the Spring Boot backend for a real-time food ordering platform supporting customer and merchant portals.}
+
+\resumeItem{Implemented live order tracking via WebSockets with latency under 300ms.}
+
+\resumeItem{Integrated Razorpay payment gateway with custom retry mechanisms for failed transactions.}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
+
+%---------- EDUCATION ----------
+
+\section{Education}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Chandigarh University}
+{2021 -- 2025}
+{Bachelor of Technology in Computer Science \& Engineering}
+{Chandigarh, India}
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
+
+%---------- ACHIEVEMENTS ----------
+
+\section{Achievements}
+
+\resumeItemListStart
+
+\resumeItem{Published 3+ mobile applications on Google Play Store and Apple App Store.}
+
+\resumeItem{Winner -- HACKSHIELD Hackathon, Chandigarh University.}
+
+\resumeItem{Runner-Up -- KAVACH National Hackathon.}
+
+\resumeItemListEnd
+
+%===========================================================
+\end{document}
